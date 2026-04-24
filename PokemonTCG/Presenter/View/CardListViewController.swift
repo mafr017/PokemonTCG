@@ -1,5 +1,5 @@
 //
-//  TestViewController.swift
+//  CardListViewController.swift
 //  PokemonTCG
 //
 //  Created by Muhammad Aditya Fathur Rahman on 23/04/26.
@@ -8,7 +8,7 @@
 import UIKit
 import SkeletonView
 
-class TestViewController: UIViewController {
+class CardListViewController: UIViewController {
     
     var viewModel = DepedencyInjectionContainer.shared.pokemonListViewModel()
     
@@ -115,7 +115,7 @@ class TestViewController: UIViewController {
     
     required init?(coder: NSCoder) {
         super.init(coder: coder)
-        self.networkMonitor = nil // This path should not be used
+        self.networkMonitor = nil
     }
     
     override func viewDidLoad() {
@@ -353,7 +353,7 @@ class TestViewController: UIViewController {
     
 }
 
-extension TestViewController : UISearchBarDelegate {
+extension CardListViewController : UISearchBarDelegate {
     
     func searchBar(_ searchBar: UISearchBar, textDidChange searchText: String) {
         searchDebounceTimer?.invalidate()
@@ -387,7 +387,7 @@ extension TestViewController : UISearchBarDelegate {
     }
 }
 
-extension TestViewController : UICollectionViewDataSource, UICollectionViewDelegate {
+extension CardListViewController : UICollectionViewDataSource, UICollectionViewDelegate {
     
     func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
         return viewModel.cards.count
@@ -441,11 +441,16 @@ extension TestViewController : UICollectionViewDataSource, UICollectionViewDeleg
     }
     
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
-        // nanti disini navigation
+        collectionView.deselectItem(at: indexPath, animated: true)
+        
+        let digimon = viewModel.cards[indexPath.item]
+        let detailVC = CardDetailViewController()
+        detailVC.viewModel = DepedencyInjectionContainer.shared.pokemonDetailViewModel(id: digimon.id)
+        navigationController?.pushViewController(detailVC, animated: true)
     }
 }
 
-extension TestViewController: SkeletonCollectionViewDataSource {
+extension CardListViewController: SkeletonCollectionViewDataSource {
 
     func collectionSkeletonView(
         _ skeletonView: UICollectionView,
@@ -462,5 +467,5 @@ extension TestViewController: SkeletonCollectionViewDataSource {
 
 
 #Preview {
-    TestViewController(networkMonitor: DepedencyInjectionContainer.shared.networkMonitor)
+    CardListViewController(networkMonitor: DepedencyInjectionContainer.shared.networkMonitor)
 }

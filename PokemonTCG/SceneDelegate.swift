@@ -21,7 +21,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         
         let window = UIWindow(windowScene: windowScene)
         
-        let rootVC = TestViewController(
+        let rootVC = CardListViewController(
             networkMonitor: DepedencyInjectionContainer.shared.networkMonitor
         )
         

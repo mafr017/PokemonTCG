@@ -19,4 +19,8 @@ final class DepedencyInjectionContainer {
     func pokemonListViewModel() -> CardListViewModel {
         CardListViewModel(apiClient: apiClient)
     }
+    
+    func pokemonDetailViewModel(id: String) -> CardDetailViewModel {
+        CardDetailViewModel(pokemonId: id, apiClient: apiClient)
+    }
 }

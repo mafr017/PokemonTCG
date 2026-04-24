@@ -11,10 +11,15 @@ struct PokemonCardsResponse: Decodable {
     let page, pageSize, count, totalCount: Int
 }
 
+struct PokemonCardDettailResponse: Decodable {
+    let data: PokemonCard?
+}
+
 struct PokemonCard: Decodable {
     let id: String
     let name: String
     let rarity: String?
+    let hp: String?
     let evolvesFrom: String?
     let evolvesTo: [String]?
     let types: [String]
