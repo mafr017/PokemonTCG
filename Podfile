@@ -6,6 +6,9 @@ target 'PokemonTCG' do
   use_frameworks!
 
   # Pods for PokemonTCG
+  pod 'Alamofire'
+  pod 'Kingfisher', '~> 7.0'
+  pod 'SkeletonView'
 
   target 'PokemonTCGTests' do
     inherit! :search_paths
