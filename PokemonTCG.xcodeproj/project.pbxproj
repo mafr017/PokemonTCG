@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		07174B67E4ECB5631E6867BE /* Pods_PokemonTCG.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62C10003C65E9B15E125CBA9 /* Pods_PokemonTCG.framework */; };
 		46A3DEC1251B74EE64371A3A /* Pods_PokemonTCGTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA1689EDB9A1BBFD84DCCE58 /* Pods_PokemonTCGTests.framework */; };
+		BBDB07DA2F9B6851001A34CF /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = BBDB07D92F9B6851001A34CF /* README.md */; };
 		E1AD0C53DE3469111B6A1E26 /* Pods_PokemonTCG_PokemonTCGUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CF2DA0097965ABD12EAAB4D /* Pods_PokemonTCG_PokemonTCGUITests.framework */; };
 /* End PBXBuildFile section */
 
@@ -38,6 +39,7 @@
 		BBDB07072F99D96A001A34CF /* PokemonTCG.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokemonTCG.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BBDB071D2F99D96C001A34CF /* PokemonTCGTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokemonTCGTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BBDB07272F99D96C001A34CF /* PokemonTCGUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokemonTCGUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBDB07D92F9B6851001A34CF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		CAD6094C213597389A436275 /* Pods-PokemonTCG-PokemonTCGUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PokemonTCG-PokemonTCGUITests.debug.xcconfig"; path = "Target Support Files/Pods-PokemonTCG-PokemonTCGUITests/Pods-PokemonTCG-PokemonTCGUITests.debug.xcconfig"; sourceTree = "<group>"; };
 		CFD90A3E43C8DE5B2E28A2C0 /* Pods-PokemonTCG.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PokemonTCG.debug.xcconfig"; path = "Target Support Files/Pods-PokemonTCG/Pods-PokemonTCG.debug.xcconfig"; sourceTree = "<group>"; };
 		E4463EFD22A3C773BB198523 /* Pods-PokemonTCGTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PokemonTCGTests.debug.xcconfig"; path = "Target Support Files/Pods-PokemonTCGTests/Pods-PokemonTCGTests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -116,6 +118,7 @@
 		BBDB06FE2F99D96A001A34CF = {
 			isa = PBXGroup;
 			children = (
+				BBDB07D92F9B6851001A34CF /* README.md */,
 				BBDB07092F99D96A001A34CF /* PokemonTCG */,
 				BBDB07202F99D96C001A34CF /* PokemonTCGTests */,
 				BBDB072A2F99D96C001A34CF /* PokemonTCGUITests */,
@@ -267,6 +270,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BBDB07DA2F9B6851001A34CF /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
